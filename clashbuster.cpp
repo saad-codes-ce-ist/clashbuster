@@ -36,23 +36,41 @@ int loadFromFile(Booking* list, int capacity);
 void loadTimetable(Booking* table, int& tcount);
 void growArray(Booking*& list, int& capacity);
 
-// ================= MEMBER 1 =================
+// ================= MEMBER 1: Muhammad Saad Raza =================
 bool timesOverlap(int s1, int e1, int s2, int e2){
-    // TODO Member 1: aik line - return (s1 < e2 && s2 < e1);
+    if(s1 < e2 && s2 < e1){
+        return true;
+    }
     return false;
 }
+
 bool hasClash(Booking* list, int n, Booking& req){
-    // TODO Member 1: loop, day match, room/teacher + timesOverlap
+    for(int i = 0; i < n; i++){
+        if(list[i].day == req.day){
+            if(list[i].room == req.room || list[i].teacher == req.teacher){
+                if(timesOverlap(list[i].start, list[i].end, req.start, req.end)){
+                    return true;
+                }
+            }
+        }
+    }
     return false;
 }
+
 bool clashesWithTimetable(Booking* table, int tcount, Booking& req){
-    // TODO Member 1: return hasClash(table, tcount, req);
-    return false;
+    return hasClash(table, tcount, req);
 }
+
 void printBooking(Booking& b){
-    // TODO Member 1: room, teacher, day, start-end aik line me
-    cout << b.room << "  " << b.teacher << "  Day " << b.day
-         << "  " << b.start << "-" << b.end << endl;
+    string days[] = {"", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"};
+    cout << "Room: " << b.room << " | Teacher: " << b.teacher << " | Day: ";
+    if(b.day >= 1 && b.day <= 5){
+        cout << days[b.day];
+    }
+    else{
+        cout << b.day;
+    }
+    cout << " | Time: " << b.start << " - " << b.end << endl;
 }
 
 // ================= MEMBER 2 =================
