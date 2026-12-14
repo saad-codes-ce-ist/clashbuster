@@ -24,10 +24,10 @@ ClashBuster is a makeup class slot booking system built in basic C++ as a Progra
 - Loops, arrays and if/else
 
 ## Group Members (Group 4)
-- Member 1 (Clash Engine): to be added
-- Member 2 (Booking Operations): to be added
-- Member 3 (Search and Free Rooms): to be added
-- Member 4 (File Handling and Main): to be added
+- Member 1 (Clash Engine): Muhammad Saad Raza
+- Member 2 (Booking Operations): Junaid Jahanzeb
+- Member 3 (Search and Free Rooms): Ayesha Kanwal
+- Member 4 (File Handling and Main): Aleena Naseer
 
 ## How to Run
 Compile clashbuster.cpp in DevC++ or any C++ compiler and run it. Keep timetable.txt in the same folder as the program.
