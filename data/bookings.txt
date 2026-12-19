@@ -1,0 +1,2 @@
+1
+# ID|First date|Start|End|Weeks|Room|Section|Teacher|Subject

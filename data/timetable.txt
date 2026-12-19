@@ -1,0 +1,585 @@
+# Clash Buster  |  IST Fall 2026  |  Monday to Friday
+# Fall section sheets take priority. Extra room-only slots in three Spring-labelled sheets are marked for verification.
+# Instructors are intentionally blank for the computing workbook. A dash means no room, section or code was supplied.
+# * applies to all rooms and sections. Multiple rooms or sections are separated by commas.
+
+[Rooms]
+# Number|Type|Name|Location|Bookable (1 = yes)
+6110|Room|Classroom|Block 6, lower ground floor|1
+6111|Room|Classroom|Block 6, lower ground floor|1
+6112|Room|Classroom|Block 6, lower ground floor|1
+6113|Room|Classroom|Block 6, lower ground floor|1
+6324|Room|Classroom|Block 6, first floor|1
+6002|Lab|Electromechanical System Lab|Block 6, basement|1
+6102|Lab|IT Lab|Block 6, lower ground floor|1
+6108|Lab|Instrumentation Lab|Block 6, lower ground floor|1
+6215|Lab|DLD Lab|Block 6, ground floor|1
+6216|Lab|Electronics Lab|Block 6, ground floor|1
+6311|Lab|Communication Lab|Block 6, first floor|1
+6312|Lab|Antenna Lab|Block 6, first floor|1
+7215|Lab|Physics Lab|Block 7, second floor|1
+7408|Lab|Drawing Lab|Block 7, fourth floor|1
+7309|Room|Chemistry venue|Only mentioned in section sheets|0
+6323|Room|Classroom|Block 6, first floor|1
+6401|Room|Classroom|Block 6, second floor|1
+6402|Room|Classroom|Block 6, second floor|1
+6404|Room|Classroom|Block 6, second floor|1
+6411|Room|Hall|Block 6, second floor|1
+6405|Room|Classroom|Block 6, second floor|1
+7306|Room|Classroom|Block 7, third floor|1
+7308|Room|Hall|Block 7, third floor|1
+7320|Room|Hall|Block 7, third floor|1
+7322|Room|Hall (no chairs)|Block 7, third floor|1
+7418|Room|Hall|Block 7, fourth floor|1
+6101|Lab|IT Lab 1|Block 6|1
+6306|Lab|IT Lab 2|Block 6|1
+6403|Lab|IT Lab 3|Block 6|1
+7211|Lab|IT Lab 4|Block 7|1
+7411|Lab|IT Lab 5|Block 7|1
+
+[Teachers]
+Dr. Abdul Wadood
+Mr. Abdullah Nawaz
+Brig. Dr. Adnan Ahmed Khan
+Mr. Adnan Jelani
+Dr. Adnan Zafar
+Ms. Aima Zahid
+Dr. Ali Irtaza
+Ms. Allishba Qazi
+Dr. Amena Ejaz Aziz
+Mr. Bilal Sarwar
+Mr. Haroon Ibrahim
+Mr. Hassan Bin Ali
+Mr. Irtiza Tariq Jaswal
+Ms. Kainat Altaf
+Ms. Khadijah Waheed
+Mr. M Ghayas Uddin
+Dr. Mahad
+Ms. Maham Tariq
+Ms. Maryam Israr
+Mr. Meer Hamza Ahmad
+Ms. Momina Mir
+Mr. Muddasser Qamar Raja
+Mr. Muhammad Ahmed
+Mr. Muhammad Naeem
+Mr. Noor ul Amin Khan
+Ms. Reena Edgar
+Dr. Rehan Mahmood
+Mr. Rehmat Ali Khan
+Ms. Rifhat Hashim
+Ms. Rimsha Nasir
+Dr. Salma Zaineb Farooq
+Mr. Shahroze Umar
+Dr. Syed Afaq Ali Shah
+Mr. Syed Jafar Hussain
+Dr. Syeda Aysha Bokhari
+Brig. Tariq Mahmood
+Ms. Tehreem Ali
+Mr. Zeeshan
+
+[Sections]
+CE-01-A
+CE-02-A
+EE-22-A
+EE-23-A
+EE-24-A
+EE-25-A
+EE-25-B
+AI-01
+AI-02
+AI-03
+CS-04-A
+CS-04-B
+CS-05-A
+CS-05-B
+CS-06-A
+CS-06-B
+CS-07-A
+CS-07-B
+DS-01
+DS-02
+DS-03
+SE-01
+SE-02
+
+[Timetable]
+# Day|Start|End|Room|Section|Instructor|Code|Subject
+Monday|08:30|11:00|6101|SE-02||-|Programming Fundamentals Lab
+Monday|08:30|11:00|6102|CE-01-A|Ms. Rifhat Hashim|209112|Data Structures Lab
+Monday|08:30|11:00|6306|DS-02||-|Computer Networks Lab
+Monday|08:30|09:30|6323|-||-|Pakistan Studies
+Monday|08:30|10:00|6401|DS-03||-|Functional English
+Monday|08:30|09:30|6402|CS-07-A||-|Programming Fundamentals
+Monday|08:30|11:00|6403|DS-01||-|Operating Systems Lab
+Monday|08:30|09:30|6404|CS-06-A||-|Information Security
+Monday|08:30|09:30|6405|CS-04-A||-|Analysis of Algorithms
+Monday|08:30|09:30|6411|AI-03||-|Application of ICT
+Monday|08:30|09:30|7308|CS-06-B||-|Data Structures
+Monday|08:30|09:30|7320|SE-01||-|Information Security
+Monday|08:30|09:30|7418|-||-|Functional English
+Monday|08:40|09:30|-|EE-23-A||-|Advisory session
+Monday|08:40|09:30|-|EE-24-A||-|Advisory session
+Monday|08:40|09:30|6112|EE-25-B|Dr. Syed Afaq Ali Shah|109201|Applied Physics
+Monday|08:40|09:30|6324|EE-22-A|Dr. Rehan Mahmood|608440|Spacecraft Engineering
+Monday|09:30|10:30|6323|CS-05-B||-|Computer Architecture
+Monday|09:30|10:30|6402|-||-|Programming Fundamentals
+Monday|09:30|10:30|6405|CS-04-B||-|Analysis of Algorithms
+Monday|09:30|10:30|6411|AI-03||-|Programming Fundamentals
+Monday|09:30|10:30|7306|CS-06-A||-|Data Structures
+Monday|09:30|10:30|7308|CS-06-B||-|Information Security
+Monday|09:30|10:30|7320|AI-02||-|Probability & Statistics
+Monday|09:30|10:30|7322|SE-01||-|Software Engineering
+Monday|09:30|10:30|7418|CS-07-B||-|Programming Fundamentals
+Monday|09:40|10:30|6110|EE-24-A|Dr. Amena Ejaz Aziz|208111|Electrical Network Analysis
+Monday|09:40|10:30|6111|EE-25-A|Dr. Syed Afaq Ali Shah|109201|Applied Physics
+Monday|09:40|11:00|6112|EE-25-B|Ms. Reena Edgar|300312|Functional English
+Monday|09:40|10:30|6113|EE-23-A|Mr. Rehmat Ali Khan|309310|Power Distribution & Utilization
+Monday|09:40|11:00|6324|EE-22-A|Dr. Syeda Aysha Bokhari|300303|Technical Writing
+Monday|10:00|11:00|6401|DS-03||-|Quantitative Reasoning I
+Monday|10:30|11:30|6323|CS-05-B||-|HCI & Computer Graphics
+Monday|10:30|11:30|6404|CS-06-A||-|Computer Networks
+Monday|10:30|11:30|6405|CS-05-A||-|Web Technologies
+Monday|10:30|11:30|7306|AI-01||-|Natural Language Processing
+Monday|10:30|11:30|7308|CS-06-B||-|Software Engineering
+Monday|10:30|11:30|7322|AI-02||-|Data Structures
+Monday|10:30|11:30|7418|CS-07-B||-|Quantitative Reasoning I
+Monday|10:40|11:30|6110|CE-02-A|Ms. Allishba Qazi|109201|Applied Physics
+Monday|11:00|13:30|6002|-||-|AVE reservation
+Monday|11:00|13:30|6101|AI-03||-|Application of Information & Communication Technologies Lab
+Monday|11:00|13:30|6102|EE-25-A|Mr. Haroon Ibrahim|109204|Applications of ICT Lab
+Monday|11:00|13:30|6216|EE-24-A|Dr. Amena Ejaz Aziz|208112|Electrical Network Analysis Lab
+Monday|11:00|13:30|6306|SE-01||-|Computer Networks Lab
+Monday|11:00|13:30|6312|-||-|AVE reservation
+Monday|11:00|12:00|6401|CS-07-A||-|Application of ICT
+Monday|11:00|12:30|6402|SE-02||-|Functional English
+Monday|11:00|13:30|6403|CS-04-A||-|Cloud Computing Lab
+Monday|11:00|12:00|6411|DS-01||-|Operating Systems
+Monday|11:00|13:30|7211|-||-|Reserved for Materials Dept
+Monday|11:00|13:00|7320|DS-03||-|Pakistan Studies
+Monday|11:00|13:30|7408|EE-25-B|Dr. Mahad|115201|Engineering Drawing
+Monday|11:00|13:30|7411|CS-04-B||-|Cloud Computing Lab
+Monday|11:10|12:00|6324|CE-01-A|Ms. Momina Mir|327401|Software Engineering
+Monday|11:30|12:30|6323|CS-05-A||-|HCI & Computer Graphics
+Monday|11:30|12:30|6404|CS-06-A||-|Software Engineering
+Monday|11:30|12:30|6405|-||-|Knowledge Representation & Reasoning
+Monday|11:30|12:30|7306|CS-05-B||-|Social Science (e.g. Applied Psychology)
+Monday|11:30|12:30|7308|-||-|Computer Networks (verify term)
+Monday|11:30|12:30|7322|AI-02||-|Multivariable Calculus
+Monday|11:30|12:30|7418|DS-02||-|Information Security
+Monday|11:40|12:30|6110|CE-02-A|Mr. Bilal Sarwar|227104|Discrete Structures
+Monday|11:40|12:30|6111|EE-23-A,EE-22-A|Ms. Kainat Altaf|323423|Probability and Statistics for Engineers (incl. repeaters)
+Monday|12:00|13:30|6401|CS-07-A||-|Functional English
+Monday|12:30|13:30|6323|CS-05-B||-|Web Technologies
+Monday|12:30|13:30|6402|SE-02||-|Quantitative Reasoning I
+Monday|12:30|13:30|6404|AI-02||-|Software Engineering
+Monday|12:30|13:30|6405|AI-01||-|Artificial Neural Network & Deep Learning
+Monday|12:30|13:30|7306|CS-05-A||-|Social Science (e.g. Applied Psychology)
+Monday|12:30|13:30|7308|CS-06-B||-|Computer Networks (verify room)
+Monday|12:30|13:30|7308|DS-02||-|Multivariable Calculus (verify room)
+Monday|12:30|13:30|7322|CS-06-A||-|Probability & Statistics
+Monday|12:30|13:30|7418|DS-01||-|Natural Language Processing
+Monday|12:40|13:30|6110|CE-02-A|Mr. Adnan Jelani|109401|Application of Information & Communication Technologies
+Monday|12:40|13:30|6113|CE-01-A|Ms. Rifhat Hashim|209111|Data Structures
+Monday|13:30|16:00|6002|EE-23-A|Mr. Muddasser Qamar Raja|309309|Electrical Machines Lab
+Monday|13:30|16:00|6101|CS-07-B||-|Application of Information & Communication Technologies Lab
+Monday|13:30|16:00|6102|EE-25-B|Mr. Adnan Jelani|109204|Applications of ICT Lab
+Monday|13:30|16:00|6108|-||-|Mech reservation
+Monday|13:30|16:00|6216|-||-|Mech reservation
+Monday|13:30|16:00|6306|AI-01||-|Natural Language Processing Lab
+Monday|13:30|16:00|6312|-||-|AVE reservation
+Monday|13:30|16:00|6403|-||-|Reserved for Avionics Dept
+Monday|13:30|14:30|6404|DS-01||-|Data Warehousing & Business Intelligence
+Monday|13:30|14:30|6411|-||-|Pakistan Studies
+Monday|13:30|14:30|7308|DS-02||-|Computer Networks
+Monday|13:30|14:30|7322|SE-01||-|Multivariable Calculus
+Monday|13:30|16:00|7411|CS-06-B||-|Data Structures Lab
+Monday|13:30|14:30|7418|AI-02||-|Information Security
+Monday|13:40|14:30|-|EE-22-A||-|Advisory session
+Monday|13:40|14:30|6111|CE-01-A|Mr. Haroon Ibrahim|209113|Computer Networks
+Monday|13:40|14:30|6324|EE-24-A|Ms. Momina Mir|227205|Data Structures and Algorithms
+Monday|14:00|15:00|6323|CS-05-B||-|Operating Systems
+Monday|14:00|16:00|6401|CS-07-A||-|Pakistan Studies
+Monday|14:00|15:00|6405|CS-04-B||-|Cloud Computing
+Monday|14:00|15:00|7306|CS-04-A||-|Technical & Business Writing
+Monday|14:30|15:30|6402|DS-02||-|Probability & Statistics
+Monday|14:30|16:00|6411|SE-02,DS-03,AI-03||-|Additional Mathematics I (pre-medical)
+Monday|14:30|15:30|7308|AI-02||-|Computer Networks
+Monday|14:30|15:30|7322|SE-01||-|Probability & Statistics
+Monday|14:40|16:00|6110|CE-01-A|Ms. Rimsha Nasir|223224|Multivariable Calculus
+Monday|14:40|15:30|6113|EE-24-A|Mr. Muhammad Ahmed|223217|Complex Variables & Transforms
+Monday|15:00|15:50|6111|EE-25-A|Ms. Rifhat Hashim|109203|Applications of ICT
+Monday|15:00|16:00|6323|-||-|Operating Systems
+Monday|15:00|16:00|6405|CS-04-A||-|Cloud Computing
+Monday|15:00|16:00|7306|CS-04-B||-|Technical & Business Writing
+Tuesday|08:30|11:00|6101|CS-07-A||-|Application of Information & Communication Technologies Lab
+Tuesday|08:30|11:00|6102|CE-02-A|Ms. Maham Tariq|109103|Programming Fundamentals Lab
+Tuesday|08:30|11:00|6306|SE-01||-|Data Structures Lab
+Tuesday|08:30|09:30|6323|-||-|Pakistan Studies
+Tuesday|08:30|10:00|6401|DS-03||-|Functional English
+Tuesday|08:30|09:30|6402|DS-02||-|Software Engineering
+Tuesday|08:30|09:30|6404|CS-06-A||-|Information Security
+Tuesday|08:30|09:30|6405|CS-04-A||-|Analysis of Algorithms
+Tuesday|08:30|09:30|6411|CS-05-A||-|Operating Systems
+Tuesday|08:30|09:30|7308|CS-06-B||-|Data Structures
+Tuesday|08:30|10:30|7320|CS-07-B||-|Pakistan Studies
+Tuesday|08:30|10:00|7322|AI-02||-|Fehm-e-Quran-II
+Tuesday|08:40|09:30|6110|EE-23-A|Ms. Aima Zahid|308115|Electromagnetic Field Theory
+Tuesday|08:40|09:30|6111|EE-25-A|Ms. Rifhat Hashim|109203|Applications of ICT
+Tuesday|08:40|09:30|6112|EE-25-B|Dr. Syed Afaq Ali Shah|109201|Applied Physics
+Tuesday|08:40|09:30|6113|CE-01-A|Mr. Irtiza Tariq Jaswal|123410|Probability & Statistics
+Tuesday|08:40|09:30|6324|EE-22-A|Dr. Rehan Mahmood|608440|Spacecraft Engineering
+Tuesday|09:30|10:30|6323|CS-05-B||-|Computer Architecture
+Tuesday|09:30|10:30|6402|DS-02||-|Information Security
+Tuesday|09:30|10:30|6404|CS-05-A||-|Web Technologies (verify room)
+Tuesday|09:30|10:30|6404|DS-01||-|Natural Language Processing (verify room)
+Tuesday|09:30|10:30|6405|CS-04-B||-|Analysis of Algorithms
+Tuesday|09:30|10:30|6411|AI-03||-|Programming Fundamentals
+Tuesday|09:30|10:30|7306|CS-06-A||-|Data Structures
+Tuesday|09:30|10:30|7308|-||-|Information Security (verify term)
+Tuesday|09:40|10:30|6111|EE-25-A|Dr. Syed Afaq Ali Shah|109201|Applied Physics
+Tuesday|09:40|10:30|6112|EE-24-A|Dr. Amena Ejaz Aziz|208111|Electrical Network Analysis
+Tuesday|09:40|10:30|6113|CE-01-A|Ms. Momina Mir|327401|Software Engineering
+Tuesday|09:40|11:00|6324|EE-22-A|Dr. Syeda Aysha Bokhari|300303|Technical Writing
+Tuesday|10:30|11:30|6323|CS-05-B||-|HCI & Computer Graphics
+Tuesday|10:30|11:30|6404|CS-06-A||-|Computer Networks
+Tuesday|10:30|12:00|6405|CS-04-A||-|Principles of Management
+Tuesday|10:30|11:30|6411|AI-03||-|Functional English
+Tuesday|10:30|11:30|7306|CS-05-A||-|Computer Architecture
+Tuesday|10:30|11:30|7308|CS-06-B||-|Software Engineering
+Tuesday|10:30|11:30|7322|AI-02||-|Data Structures
+Tuesday|10:30|11:30|7418|CS-07-B||-|Quantitative Reasoning I
+Tuesday|10:40|11:30|6111|EE-24-A|Mr. Muhammad Ahmed|223217|Complex Variables & Transforms
+Tuesday|10:40|11:30|6112|EE-25-B|Mr. Shahroze Umar|214301|Thermodynamics
+Tuesday|11:00|13:30|6101|DS-03||-|Application of Information & Communication Technologies Lab
+Tuesday|11:00|13:30|6215|-||-|SS reservation
+Tuesday|11:00|13:30|6216|-||-|SS reservation
+Tuesday|11:00|13:30|6306|DS-02||-|Data Structures Lab
+Tuesday|11:00|13:30|6311,6102|EE-23-A|Dr. Amena Ejaz Aziz|308202|Communication Systems Lab
+Tuesday|11:00|13:30|6312|-||-|AVE reservation
+Tuesday|11:00|12:30|6401|-||-|Fehm-e-Quran-II (room sheet only, verify)
+Tuesday|11:00|12:30|6401|SE-01||-|Fehm-e-Quran-I
+Tuesday|11:00|12:30|6402|SE-02||-|Functional English
+Tuesday|11:00|13:30|6403|DS-01||-|Data Warehousing & Business Intelligence Lab
+Tuesday|11:00|13:30|7215|EE-25-A|Ms. Maryam Israr|109202|Applied Physics Lab
+Tuesday|11:10|12:00|6324|EE-22-A|Mr. M Ghayas Uddin|508138|VLSI Design
+Tuesday|11:30|12:30|6323|CS-05-A||-|HCI & Computer Graphics
+Tuesday|11:30|12:30|6404|CS-06-A||-|Software Engineering
+Tuesday|11:30|12:30|6411|AI-01||-|Natural Language Processing
+Tuesday|11:30|12:30|7306|CS-05-B||-|Social Science (e.g. Applied Psychology)
+Tuesday|11:30|12:30|7308|-||-|Computer Networks (verify term)
+Tuesday|11:30|13:30|7320|AI-03||-|Pakistan Studies
+Tuesday|11:30|12:30|7322|AI-02||-|Multivariable Calculus
+Tuesday|11:30|12:30|7418|-||-|Information Security
+Tuesday|11:40|12:30|-|EE-25-B||-|Advisory session
+Tuesday|11:40|12:30|6110|CE-02-A|Ms. Allishba Qazi|109201|Applied Physics
+Tuesday|11:40|12:30|6324|EE-24-A|Ms. Momina Mir|227205|Data Structures and Algorithms (printed time, verify)
+Tuesday|12:00|13:30|6405|CS-04-B||-|Principles of Management
+Tuesday|12:10|13:30|6324|EE-22-A|Dr. Salma Zaineb Farooq|508517|Digital Signal Processing (repeaters)
+Tuesday|12:30|13:30|6323|CS-05-B||-|Web Technologies
+Tuesday|12:30|14:00|6401|CS-07-A||-|Functional English
+Tuesday|12:30|13:30|6402|SE-02||-|Quantitative Reasoning I
+Tuesday|12:30|13:30|6404|AI-02||-|Software Engineering
+Tuesday|12:30|13:30|6411|CS-07-B||-|Application of ICT
+Tuesday|12:30|13:30|7306|CS-05-A||-|Social Science (e.g. Applied Psychology)
+Tuesday|12:30|13:30|7308|SE-01,CS-06-B||-|Computer Networks
+Tuesday|12:40|13:30|6110|CE-02-A|Ms. Maham Tariq|109102|Programming Fundamentals
+Tuesday|12:40|13:30|6111|EE-24-A|Mr. Muddasser Qamar Raja|208412|Digital Logic Design
+Tuesday|12:40|13:30|6113|CE-01-A|Ms. Rifhat Hashim|209111|Data Structures
+Tuesday|13:30|16:00|6002|-||-|AVE reservation
+Tuesday|13:30|16:00|6101|CS-07-B||-|Programming Fundamentals Lab
+Tuesday|13:30|16:00|6102|CE-01-A|Mr. Haroon Ibrahim|209114|Computer Networks Lab
+Tuesday|13:30|16:00|6215|-||-|AVE reservation
+Tuesday|13:30|16:00|6216|-||-|Mech reservation
+Tuesday|13:30|16:00|6306|CS-06-A||-|Information Security Lab
+Tuesday|13:30|16:00|6312|-||-|AVE reservation
+Tuesday|13:30|16:00|6403|DS-01||-|Natural Language Processing Lab
+Tuesday|13:30|14:30|6404|CS-06-B||-|Information Security
+Tuesday|13:30|14:30|6411|AI-03||-|Application of ICT
+Tuesday|13:30|16:00|7211|-||-|Reserved for Maths Dept
+Tuesday|13:30|14:30|7308|DS-02||-|Computer Networks
+Tuesday|13:30|14:30|7322|SE-01||-|Multivariable Calculus
+Tuesday|13:30|16:00|7411|AI-01||-|Data Mining Lab
+Tuesday|13:40|14:30|6112|EE-23-A,EE-22-A|Ms. Kainat Altaf|323423|Probability and Statistics for Engineers (incl. repeaters)
+Tuesday|13:40|14:30|6324|EE-24-A|Ms. Momina Mir|227205|Data Structures and Algorithms (grid hold, verify)
+Tuesday|14:00|14:50|6110|CE-02-A|Mr. Bilal Sarwar|227104|Discrete Structures
+Tuesday|14:00|14:50|6111|EE-25-A|Dr. Abdul Wadood|109301|Occupational Health and Safety
+Tuesday|14:00|15:00|6401|CS-07-A||-|Quantitative Reasoning I
+Tuesday|14:00|15:00|6405|CS-04-B||-|Cloud Computing
+Tuesday|14:00|15:00|7306|CS-04-A||-|Technical & Business Writing
+Tuesday|14:30|15:30|6402|DS-02||-|Probability & Statistics
+Tuesday|14:30|16:00|6411|SE-02,DS-03,AI-03||-|Additional Mathematics I (pre-medical)
+Tuesday|14:30|15:30|7308|AI-02||-|Computer Networks
+Tuesday|14:30|15:30|7322|SE-01||-|Probability & Statistics
+Tuesday|14:40|16:00|6324|EE-22-A|Brig. Tariq Mahmood|408116|Power Electronics (Elective)
+Tuesday|15:00|15:50|6110|CE-02-A|Ms. Khadijah Waheed|300312|Functional English
+Tuesday|15:00|15:50|6112|EE-25-B|Dr. Abdul Wadood|109301|Occupational Health and Safety
+Tuesday|15:00|16:00|6405|CS-04-A||-|Cloud Computing
+Tuesday|15:00|16:00|7306|CS-04-B||-|Technical & Business Writing
+Wednesday|08:30|11:00|6002|-||-|AVE reservation
+Wednesday|08:30|11:00|6101|AI-02||-|Computer Networks Lab
+Wednesday|08:30|11:00|6102|CE-02-A|Mr. Adnan Jelani|109402|Application of Information & Communication Technologies Lab
+Wednesday|08:30|11:00|6306|CS-05-B||-|Operating Systems Lab
+Wednesday|08:30|11:00|6312|-||-|AVE reservation
+Wednesday|08:30|09:30|6323|CS-07-B||-|Functional English
+Wednesday|08:30|10:00|6401|-||-|Fehm e Quran 1
+Wednesday|08:30|09:30|6402|CS-07-A||-|Programming Fundamentals
+Wednesday|08:30|11:00|6403|CS-05-A||-|HCI & Computer Graphics Lab
+Wednesday|08:30|09:30|6404|CS-06-A||-|Probability & Statistics
+Wednesday|08:30|09:30|6405|CS-04-A||-|Analysis of Algorithms
+Wednesday|08:30|09:30|6411|AI-03||-|Quantitative Reasoning I
+Wednesday|08:30|09:30|7306|AI-01||-|Data Mining (verify room)
+Wednesday|08:30|10:30|7306|CS-04-B||-|Entrepreneurship (verify room)
+Wednesday|08:30|09:30|7308|CS-06-B||-|Data Structures
+Wednesday|08:30|10:30|7320|-||-|Entrepreneurship (verify term)
+Wednesday|08:30|09:30|7322|-||-|Information Security (verify term)
+Wednesday|08:30|09:30|7418|DS-02||-|Software Engineering
+Wednesday|08:40|14:00|-|EE-22-A|Mr. Meer Hamza Ahmad|499901|Design Project I (FYP day)
+Wednesday|08:40|09:30|6110|EE-23-A|Ms. Kainat Altaf|323423|Probability and Statistics for Engineers
+Wednesday|08:40|09:30|6111|EE-25-A|Mr. Shahroze Umar|214301|Thermodynamics
+Wednesday|08:40|09:30|6112|EE-25-B|Mr. Muhammad Naeem|123820|Calculus and Analytical Geometry
+Wednesday|08:40|09:30|6113|CE-01-A|Mr. Irtiza Tariq Jaswal|123410|Probability & Statistics
+Wednesday|08:40|09:30|6324|EE-22-A||-|Probability / Thermodynamics repeaters (venue precaution)
+Wednesday|09:30|10:30|6323|AI-01||-|Operating Systems
+Wednesday|09:30|11:00|6402|SE-02||-|Programming Fundamentals
+Wednesday|09:30|10:30|6404|SE-01||-|Software Engineering
+Wednesday|09:30|10:30|6405|CS-04-A||-|Technical & Business Writing
+Wednesday|09:30|10:30|6411|AI-03||-|Programming Fundamentals
+Wednesday|09:30|10:30|7306|DS-01||-|Data Mining (verify room)
+Wednesday|09:30|11:00|7411|CS-06-A||-|Multivariable Calculus
+Wednesday|09:30|10:30|7418|DS-02||-|Fehm-e-Quran-II
+Wednesday|09:40|10:30|6110|EE-23-A|Ms. Aima Zahid|309308|Electrical Machines
+Wednesday|09:40|10:30|6111|EE-25-A|Mr. Muhammad Naeem|123820|Calculus and Analytical Geometry
+Wednesday|09:40|10:30|6112|EE-24-A|Dr. Amena Ejaz Aziz|208111|Electrical Network Analysis
+Wednesday|09:40|11:00|6324|EE-22-A|Dr. Salma Zaineb Farooq|508517|Digital Signal Processing (repeaters)
+Wednesday|10:00|11:00|6401|DS-03||-|Application of ICT
+Wednesday|10:30|12:00|6323|AI-01||-|Knowledge Representation & Reasoning
+Wednesday|10:30|11:30|6404|-||-|Multivariable Calculus
+Wednesday|10:30|12:00|6405|CS-04-A||-|Principles of Management
+Wednesday|10:30|11:30|7308|CS-06-B||-|Software Engineering
+Wednesday|10:30|11:30|7320|DS-02||-|Probability & Statistics
+Wednesday|10:30|11:30|7322|DS-01||-|Operating Systems
+Wednesday|10:30|11:30|7418|CS-07-B||-|Programming Fundamentals
+Wednesday|10:40|11:30|6111|EE-25-A|Ms. Tehreem Ali|300312|Functional English
+Wednesday|10:40|11:30|6112|EE-25-B|Mr. Shahroze Umar|214301|Thermodynamics
+Wednesday|11:00|13:30|6101|AI-03||-|Programming Fundamentals Lab
+Wednesday|11:00|13:30|6102|CE-01-A|Ms. Maham Tariq|209118|Information Security Lab
+Wednesday|11:00|13:30|6306|AI-02||-|Information Security Lab
+Wednesday|11:00|13:30|6311|EE-22-A|Dr. Salma Zaineb Farooq|508518|Digital Signal Processing Lab
+Wednesday|11:00|12:30|6401|DS-03||-|Programming Fundamentals
+Wednesday|11:00|12:00|6402|SE-02||-|Application of ICT
+Wednesday|11:00|13:30|6403|CS-05-B||-|HCI & Computer Graphics Lab
+Wednesday|11:00|12:00|6411|-||-|Computer Architecture
+Wednesday|11:00|13:30|7211|-||-|Reserved for Materials Dept
+Wednesday|11:00|13:30|7215|CE-02-A|Mr. Abdullah Nawaz|109202|Applied Physics Lab
+Wednesday|11:00|12:00|7306|CS-04-B||-|Analysis of Algorithms
+Wednesday|11:00|13:30|7411|CS-05-A||-|Web Technologies Lab
+Wednesday|11:30|12:30|6404|CS-06-A||-|Software Engineering
+Wednesday|11:30|12:30|7308|CS-06-B||-|Multivariable Calculus
+Wednesday|11:30|12:30|7418|SE-01||-|Data Structures
+Wednesday|11:40|12:30|-|EE-25-A||-|Advisory session
+Wednesday|11:40|12:30|6111|EE-23-A|Ms. Aima Zahid|308115|Electromagnetic Field Theory
+Wednesday|11:40|12:30|6324|EE-24-A|Ms. Momina Mir|227205|Data Structures and Algorithms
+Wednesday|12:00|13:30|6405|CS-04-B||-|Principles of Management
+Wednesday|12:00|13:00|6411|CS-07-B||-|Application of ICT
+Wednesday|12:00|14:00|7306|CS-04-A||-|Entrepreneurship
+Wednesday|12:30|13:30|6323|CS-06-A||-|Data Structures
+Wednesday|12:30|13:30|6401|DS-03||-|Quantitative Reasoning I
+Wednesday|12:30|13:30|6402|SE-02||-|Quantitative Reasoning I
+Wednesday|12:30|14:00|6404|CS-06-B||-|Probability & Statistics
+Wednesday|12:30|13:30|7308|SE-01||-|Computer Networks
+Wednesday|12:30|13:30|7418|DS-02||-|Data Structures
+Wednesday|12:40|13:30|6111|EE-23-A|Mr. Rehmat Ali Khan|309310|Power Distribution & Utilization
+Wednesday|12:40|13:30|6112|EE-25-B|Mr. Adnan Jelani|109203|Applications of ICT
+Wednesday|12:40|13:30|6113|EE-24-A|Mr. Muddasser Qamar Raja|208412|Digital Logic Design
+Wednesday|13:30|16:00|6102|EE-22-A|Dr. Salma Zaineb Farooq|508518|Digital Signal Processing Lab (repeaters)
+Wednesday|13:30|16:00|6108|-||-|Mech reservation
+Wednesday|13:30|16:00|6216|-||-|Mech reservation
+Wednesday|13:30|16:00|6306|-||-|Reserved for Avionics Dept
+Wednesday|13:30|14:30|6323|AI-02||-|Data Structures
+Wednesday|13:30|16:00|7211|-||-|Reserved for Materials Dept
+Wednesday|13:30|14:30|7320|DS-02||-|Multivariable Calculus
+Wednesday|14:00|16:00|*|*||-|VC / activities - no make-up classes
+Wednesday|14:00|16:00|7309|EE-25-A,EE-25-B|Mr. Syed Jafar Hussain|111181|Fundamental Chemistry (ICS students only)
+Thursday|08:30|11:00|6101|CS-07-A||-|Programming Fundamentals Lab
+Thursday|08:30|11:00|6102|EE-24-A|Ms. Momina Mir|227206|Data Structures and Algorithms Lab
+Thursday|08:30|11:00|6108|-||-|Aero reservation
+Thursday|08:30|11:00|6306|CS-05-A||-|Operating Systems Lab
+Thursday|08:30|09:30|6323|CS-06-B||-|Multivariable Calculus
+Thursday|08:30|09:30|6402|AI-01||-|Data Mining
+Thursday|08:30|11:00|6403|CS-05-B||-|Web Technologies Lab
+Thursday|08:30|09:30|6404|CS-06-A||-|Probability & Statistics
+Thursday|08:30|09:30|6405|DS-01||-|Business Process Analysis
+Thursday|08:30|09:30|6411|AI-03||-|Quantitative Reasoning I
+Thursday|08:30|11:00|7211|-||-|Reserved for Space Science Dept
+Thursday|08:30|09:30|7308|DS-02||-|Software Engineering
+Thursday|08:30|09:30|7322|-||-|Information Security (verify term)
+Thursday|08:30|09:30|7418|CS-07-B||-|Functional English
+Thursday|08:40|09:30|-|CE-01-A||-|Advisory session
+Thursday|08:40|10:00|6110|EE-23-A|Dr. Adnan Zafar|308201|Communication Systems
+Thursday|08:40|09:30|6111|EE-25-A|Mr. Shahroze Umar|214301|Thermodynamics
+Thursday|08:40|09:30|6112|EE-25-B|Mr. Muhammad Naeem|123820|Calculus and Analytical Geometry
+Thursday|08:40|09:30|6113|CE-02-A|Mr. Bilal Sarwar|227104|Discrete Structures
+Thursday|08:40|10:00|6324|EE-22-A|Brig. Dr. Adnan Ahmed Khan|408616|Digital Communication (Elective)
+Thursday|09:00|10:00|6401|-||-|Programming Fundamentals
+Thursday|09:30|10:30|6323|AI-01||-|Operating Systems
+Thursday|09:30|11:00|6402|SE-02||-|Programming Fundamentals
+Thursday|09:30|10:30|6404|-||-|Natural Language Processing
+Thursday|09:30|10:30|6405|DS-01||-|Data Mining
+Thursday|09:30|10:30|6411|-||-|Pakistan Studies
+Thursday|09:30|11:00|7306|CS-06-B||-|Fehm-e-Quran-I
+Thursday|09:30|10:30|7308|-||-|Probability & Statistics (verify term)
+Thursday|09:30|10:30|7320|AI-02||-|Probability & Statistics
+Thursday|09:30|10:30|7418|CS-07-B||-|Programming Fundamentals
+Thursday|09:40|10:30|6111|EE-25-A|Mr. Muhammad Naeem|123820|Calculus and Analytical Geometry
+Thursday|09:40|11:00|6112|EE-25-B|Ms. Reena Edgar|300312|Functional English
+Thursday|10:00|11:00|6401|DS-03||-|Application of ICT
+Thursday|10:00|11:30|7411|CS-06-A||-|Multivariable Calculus (section time)
+Thursday|10:10|11:00|6110|EE-23-A|Ms. Aima Zahid|309308|Electrical Machines
+Thursday|10:10|11:00|6324|EE-22-A|Mr. M Ghayas Uddin|508138|VLSI Design
+Thursday|10:10|11:45|7411|CS-06-A||-|Multivariable Calculus (room time, verify)
+Thursday|10:30|12:00|6323|AI-01||-|Knowledge Representation & Reasoning
+Thursday|10:30|11:30|6404|-||-|Multivariable Calculus
+Thursday|10:30|11:30|6405|-||-|Operating Systems
+Thursday|10:30|11:30|6411|AI-03||-|Functional English
+Thursday|10:30|11:30|7308|DS-02||-|Multivariable Calculus
+Thursday|10:30|11:30|7320|SE-01||-|Information Security
+Thursday|10:30|11:30|7322|-||-|Data Structures (verify term)
+Thursday|10:30|11:30|7418|CS-07-B||-|Quantitative Reasoning I
+Thursday|10:40|11:30|6113|CE-01-A|Ms. Maham Tariq|209117|Information Security
+Thursday|11:00|13:30|6101|DS-01||-|Data Mining Lab
+Thursday|11:00|13:30|6102|EE-22-A|Mr. M Ghayas Uddin|508139|VLSI Design Lab
+Thursday|11:00|13:30|6108|-||-|Aero reservation
+Thursday|11:00|13:30|6215|EE-24-A|Mr. Muddasser Qamar Raja|208413|Digital Logic Design Lab
+Thursday|11:00|13:30|6306|CS-05-B||-|Computer Architecture Lab
+Thursday|11:00|12:00|6402|SE-02||-|Application of ICT
+Thursday|11:00|13:30|6403|CS-05-A||-|Mobile Application Development Lab
+Thursday|11:00|12:30|6405|DS-03||-|Programming Fundamentals (section time) (verify room)
+Thursday|11:00|13:30|7211|-||-|Reserved for Materials Dept
+Thursday|11:00|13:30|7215|EE-25-B|Mr. Noor ul Amin Khan|109202|Applied Physics Lab
+Thursday|11:00|12:30|7306|CS-06-B||-|Probability & Statistics
+Thursday|11:00|13:30|7408|EE-25-A|Mr. Zeeshan|115201|Engineering Drawing
+Thursday|11:30|12:30|6404|-||-|Information Security
+Thursday|11:30|13:00|6405|DS-03||-|Programming Fundamentals (room time, verify)
+Thursday|11:30|12:30|6411|CS-07-A||-|Programming Fundamentals
+Thursday|11:30|12:30|7320|-||-|Functional English (verify term)
+Thursday|11:30|12:30|7322|AI-02||-|Multivariable Calculus
+Thursday|11:30|12:30|7418|SE-01||-|Data Structures
+Thursday|11:40|12:30|6110|CE-02-A|Mr. Adnan Jelani|109401|Application of Information & Communication Technologies
+Thursday|11:40|12:30|6111|EE-23-A|Ms. Aima Zahid|308115|Electromagnetic Field Theory
+Thursday|11:40|12:30|6324|CE-01-A|Ms. Momina Mir|327401|Software Engineering
+Thursday|12:00|13:30|6402|CS-06-A||-|Fehm-e-Quran-I
+Thursday|12:30|13:30|6323|SE-02||-|Pakistan Studies
+Thursday|12:30|13:30|6401|CS-07-A||-|Quantitative Reasoning I
+Thursday|12:30|13:30|6404|AI-02||-|Software Engineering
+Thursday|12:30|13:30|6411|-||-|Reserved for Avionics Dept
+Thursday|12:30|13:30|7306|AI-01||-|Social Science (e.g. Applied Psychology)
+Thursday|12:30|13:30|7308|CS-06-B||-|Multivariable Calculus
+Thursday|12:30|13:30|7322|SE-01||-|Probability & Statistics
+Thursday|12:30|13:30|7418|DS-02||-|Data Structures
+Thursday|12:40|13:30|6110|CE-02-A|Ms. Maham Tariq|109102|Programming Fundamentals
+Thursday|12:40|13:30|6111|EE-23-A|Mr. Rehmat Ali Khan|309310|Power Distribution & Utilization
+Thursday|13:30|16:00|6002,6102|EE-23-A|Mr. Rehmat Ali Khan|309311|Power Distribution & Utilization Lab
+Thursday|13:30|16:00|6101|SE-02||-|Application of Information & Communication Technologies Lab
+Thursday|13:30|16:00|6215|-||-|AVE reservation
+Thursday|13:30|16:00|6306|CS-06-B||-|Information Security Lab
+Thursday|13:30|16:00|6312|-||-|AVE reservation
+Thursday|13:30|16:00|6403|AI-01||-|Artificial Neural Network & Deep Learning Lab
+Thursday|13:30|14:30|7306|DS-01||-|Data Warehousing & Business Intelligence
+Thursday|13:30|15:00|7308|DS-02||-|Fehm-e-Quran-II
+Thursday|13:30|14:30|7322|SE-01||-|Multivariable Calculus
+Thursday|13:30|16:00|7411|CS-06-A||-|Computer Networks Lab
+Thursday|13:40|14:30|6111|CE-01-A|Mr. Haroon Ibrahim|209113|Computer Networks
+Thursday|13:40|14:30|6112|EE-25-B|Mr. Adnan Jelani|109203|Applications of ICT
+Thursday|13:40|14:30|6324|EE-22-A|Dr. Rehan Mahmood|608440|Spacecraft Engineering
+Thursday|14:00|15:00|-|CS-05-B||-|Advisory / tutorial session
+Thursday|14:00|14:50|6110|CE-02-A|Ms. Khadijah Waheed|300312|Functional English
+Thursday|14:00|15:00|6405|CS-05-A||-|Mobile Application Development
+Thursday|14:30|16:00|6411|CS-07-A,CS-07-B||-|Additional Mathematics I (pre-medical)
+Thursday|14:40|15:30|6112|EE-24-A|Mr. Muddasser Qamar Raja|208412|Digital Logic Design
+Thursday|14:40|16:00|6113|CE-01-A|Ms. Rimsha Nasir|223224|Multivariable Calculus
+Thursday|14:40|16:00|6324|EE-22-A|Brig. Tariq Mahmood|408116|Power Electronics (Elective)
+Thursday|14:55|16:00|-|AI-03||-|Advisory / tutorial session
+Thursday|15:00|16:00|-|DS-03,SE-01,DS-02,AI-02,DS-01,CS-04-A,CS-04-B||-|Advisory / tutorial session
+Thursday|15:00|15:50|6111|EE-25-A|Ms. Tehreem Ali|300312|Functional English
+Thursday|15:00|16:00|6401|-||-|Advisory / tutorial session
+Thursday|15:00|16:00|6402|-||-|Advisory / tutorial session
+Thursday|15:00|16:00|6404|CS-05-A||-|Computer Architecture
+Thursday|15:00|16:00|6405|CS-05-B||-|Mobile Application Development
+Friday|08:30|09:30|-|AI-01||-|Advisory / tutorial session
+Friday|08:30|11:00|6002|-||-|AVE reservation
+Friday|08:30|11:00|6101|CS-06-A||-|Data Structures Lab
+Friday|08:30|11:00|6102|-||-|SS reservation
+Friday|08:30|11:00|6108|-||-|Aero reservation
+Friday|08:30|11:00|6306|DS-02||-|Information Security Lab
+Friday|08:30|10:00|6323|SE-01||-|Fehm-e-Quran-I
+Friday|08:30|09:30|6401|CS-07-B||-|Functional English
+Friday|08:30|09:30|6402|-||-|Multivariable Calculus
+Friday|08:30|11:00|6403|CS-05-A||-|Computer Architecture Lab
+Friday|08:30|10:30|6405|DS-01||-|Social Science (e.g. Applied Psychology)
+Friday|08:30|09:30|6411|AI-03||-|Quantitative Reasoning I
+Friday|08:30|11:00|7211|-||-|Reserved for Space Science Dept
+Friday|08:30|09:30|7306|CS-04-B||-|Technical & Business Writing
+Friday|08:30|11:00|7411|-||-|Reserved for Material Dept
+Friday|08:40|10:00|6110|EE-23-A|Dr. Adnan Zafar|308201|Communication Systems
+Friday|08:40|09:30|6111|EE-25-A|Mr. Shahroze Umar|214301|Thermodynamics
+Friday|08:40|09:30|6112|EE-25-B|Mr. Muhammad Naeem|123820|Calculus and Analytical Geometry
+Friday|08:40|09:30|6113|CE-01-A|Mr. Irtiza Tariq Jaswal|123410|Probability & Statistics
+Friday|08:40|10:00|6324|EE-22-A|Brig. Dr. Adnan Ahmed Khan|408616|Digital Communication (Elective)
+Friday|09:00|10:00|7320|AI-02||-|Probability & Statistics
+Friday|09:30|10:30|6404|AI-03||-|Functional English
+Friday|09:30|12:30|6411|-||-|Reserved for Avionics Dept
+Friday|09:30|11:00|7322|CS-06-B||-|Fehm-e-Quran-I (verify room)
+Friday|09:40|10:30|-|CE-02-A||-|Advisory session
+Friday|09:40|10:30|6111|EE-25-A|Mr. Muhammad Naeem|123820|Calculus and Analytical Geometry
+Friday|09:40|10:30|6112|EE-24-A|Mr. Muhammad Ahmed|223217|Complex Variables & Transforms
+Friday|09:40|10:30|6113|CE-01-A|Ms. Rifhat Hashim|209111|Data Structures
+Friday|10:00|11:00|6323|CS-05-B||-|Operating Systems
+Friday|10:00|11:00|6401|CS-07-A||-|Application of ICT
+Friday|10:00|11:30|7320|AI-02||-|Fehm-e-Quran-II
+Friday|10:00|11:00|7322|DS-03||-|Quantitative Reasoning I (verify room)
+Friday|10:00|11:00|7418|SE-01||-|Software Engineering
+Friday|10:10|11:00|6110|EE-23-A|Ms. Aima Zahid|309308|Electrical Machines
+Friday|10:10|11:00|6324|EE-22-A|Mr. M Ghayas Uddin|508138|VLSI Design
+Friday|10:30|11:30|6404|-||-|Fehm-e-Quran-I
+Friday|10:30|11:30|6405|-||-|Fehm e Quran 1
+Friday|10:30|11:30|7306|AI-01||-|Social Science (e.g. Applied Psychology)
+Friday|10:40|11:30|6111|EE-25-A|Ms. Tehreem Ali|300312|Functional English
+Friday|10:40|11:30|6112|EE-25-B|Mr. Shahroze Umar|214301|Thermodynamics
+Friday|10:40|11:30|6113|CE-01-A|Ms. Maham Tariq|209117|Information Security
+Friday|11:00|13:30|6101|DS-03||-|Programming Fundamentals Lab
+Friday|11:00|13:30|6108|-||-|Aero reservation
+Friday|11:00|13:30|6216|EE-22-A|Dr. Rehan Mahmood|408141|Power Electronics Lab (Elective)
+Friday|11:00|13:30|6306|-||-|Mobile Application Development Lab (room unclear)
+Friday|11:00|13:30|6311,6102|EE-22-A|Dr. Ali Irtaza|408617|Digital Communication Lab (Elective)
+Friday|11:00|13:30|6312|-||-|AVE reservation
+Friday|11:00|12:00|6323|CS-05-A||-|Operating Systems
+Friday|11:00|13:30|6403|-||-|Cloud Computing Lab (room sheet only, verify)
+Friday|11:00|13:30|6403|CS-05-B||-|Mobile Application Development Lab (verify room)
+Friday|11:00|13:30|7211|-||-|Reserved for Materials Dept
+Friday|11:00|12:30|7308|DS-02||-|Fehm-e-Quran-II
+Friday|11:00|13:30|7411|CS-06-B||-|Computer Networks Lab
+Friday|11:30|12:30|6405|AI-01||-|Artificial Neural Network & Deep Learning
+Friday|11:30|12:30|7320|AI-02||-|Information Security
+Friday|11:30|12:30|7418|SE-01||-|Data Structures
+Friday|11:40|12:30|6110|CE-02-A|Ms. Khadijah Waheed|300312|Functional English
+Friday|11:40|12:30|6113|EE-24-A|Mr. Hassan Bin Ali|300129|Islamic Studies
+Friday|12:00|13:00|6402|-||-|Multivariable Calculus
+Friday|12:30|13:30|6323|SE-02||-|Pakistan Studies
+Friday|12:30|13:30|6401|CS-07-A||-|Quantitative Reasoning I
+Friday|12:30|13:30|7306|DS-01||-|Business Process Analysis
+Friday|12:30|14:00|7320|CS-06-A||-|Fehm-e-Quran-I
+Friday|12:30|13:30|7418|DS-02||-|Data Structures
+Friday|12:40|13:30|6110|CE-02-A|Ms. Maham Tariq|109102|Programming Fundamentals
+Friday|12:40|13:30|6113|EE-24-A|Mr. Hassan Bin Ali|300129|Islamic Studies
+Friday|13:30|14:20|*|*||-|Juma break
+Friday|13:30|16:00|6101|SE-01||-|Information Security Lab
+Friday|13:30|16:00|6306|AI-02||-|Data Structures Lab
+Friday|13:30|16:00|6312|-||-|AVE reservation
+Friday|13:30|16:00|6403|DS-01||-|Business Process Analysis
+Friday|13:30|16:00|7211|-||-|Reserved for Maths Dept
+Friday|13:30|16:00|7411|AI-01||-|Operating Systems Lab
+Friday|14:00|15:00|6405|CS-05-A||-|Mobile Application Development
+Friday|14:30|15:30|6401|-||-|Fehm-e-Quran-II
+Friday|14:30|16:00|6411|CS-07-A,CS-07-B||-|Additional Mathematics I (pre-medical)
+Friday|15:00|16:00|-|SE-02,CS-06-A,CS-06-B,CS-05-A||-|Advisory / tutorial session
+Friday|15:00|16:00|6405|CS-05-B||-|Mobile Application Development
